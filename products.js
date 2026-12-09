@@ -217,7 +217,9 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Olee%20Brownies,%20I'd%20like%20to%20know%20more%20about%20your%20Party%20/%20Event%20Packages.",
         "images": [
             "images/Party Events 01.jpg",
-            "images/Party Events 02.jpg"
+            "images/Party Events 02.jpg",
+            "images/Party Events 03.jpg",
+            "images/Party Events 04.jpg"
         ]
     },
     {
@@ -230,7 +232,9 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Olee%20Brownies,%20I'd%20like%20to%20know%20more%20about%20your%20Gift%20Packages.",
         "images": [
             "images/Gift Packages 01.jpg",
-            "images/Gift Packages 02.jpg"
+            "images/Gift Packages 02.jpg",
+            "images/Gift Packages 03.jpg"
+
         ]
     },
     {
@@ -243,7 +247,9 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Olee%20Brownies,%20I'd%20like%20to%20know%20more%20about%20your%20Budget%20Treats.",
         "images": [
             "images/Budget Treats 01.jpg",
-            "images/Budget Treats 02.jpg"
+            "images/Budget Treats 02.jpg",
+            "images/Budget Treats 03.jpg",
+
         ]
     }
 ];
