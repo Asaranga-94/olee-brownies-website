@@ -117,14 +117,11 @@
 
 <script src="products.js"></script>
 
-<!-- Christmas Snowfall: December 1–31, 2026 -->
+<!-- Christmas Snowfall: Every December 1–31 -->
 <script>
 (function () {
-  const now = new Date();
-  const start = new Date(2026, 11, 1);
-  const end = new Date(2027, 0, 1);
 
-  if (now < start || now >= end) return;
+  if (new Date().getMonth() !== 11) return;
 
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
