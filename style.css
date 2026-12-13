@@ -1090,3 +1090,38 @@ body{
         height: 140px !important;
     }
 }
+
+/* Final approved footer social icon style */
+.footer-socials {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.footer-socials a {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    color: #ffffff !important;
+    background: transparent !important;
+    border: 1.5px solid #ffffff !important;
+    border-radius: 50% !important;
+    box-sizing: border-box;
+}
+
+.footer-socials img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    filter: brightness(0) invert(1) !important;
+}
+
+.footer-socials a:hover {
+    opacity: 0.75;
+}
