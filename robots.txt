@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asaranga-94.github.io/olee-brownies-website/sitemap.xml
+Sitemap: https://oleebrownies.lk/sitemap.xml

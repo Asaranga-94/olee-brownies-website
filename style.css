@@ -758,3 +758,335 @@ body{
     .details-info h1{font-size:30px;}
     .details-back-top{font-size:12px; padding:8px 12px;}
 }
+
+/* =========================
+   OLEE PROMOTION STYLES
+========================= */
+
+.catalog-card-badges{
+    display:flex;
+    justify-content:center;
+    padding:14px 10px 0;
+}
+
+.best-seller-badge{
+    display:inline-block;
+    padding:6px 13px;
+    border:1px solid #b8944d;
+    border-radius:20px;
+    color:#000000;
+    background:#fffaf0;
+    font-size:10px;
+    letter-spacing:1.5px;
+    font-weight:bold;
+}
+
+.catalog-card-price{
+    padding:0 12px 20px;
+    text-align:center;
+}
+
+.promotion-price{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:center;
+    gap:7px 10px;
+}
+
+.promotion-old-price{
+    color:#8b817c;
+    text-decoration:line-through;
+    font-size:14px;
+}
+
+.promotion-new-price{
+    color:#2b1b14;
+    font-size:19px;
+    font-weight:bold;
+}
+
+.promotion-save{
+    display:inline-block;
+    padding:6px 10px;
+    border-radius:20px;
+    background:#e5f3e8;
+    color:#28733c;
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:.3px;
+}
+
+.details-price.promotion-price{
+    justify-content:flex-start;
+    margin:24px 0;
+}
+
+.details-price.promotion-price .promotion-old-price{
+    font-size:17px;
+}
+
+.details-price.promotion-price .promotion-new-price{
+    font-size:27px;
+}
+
+.details-price.promotion-price .promotion-save{
+    font-size:12px;
+}
+
+
+
+/* SAVE badge below product name, aligned right */
+.catalog-card-save {
+    display: flex;
+    justify-content: flex-end;
+    padding: 8px 12px 14px;
+}
+
+
+/* Homepage SAVE badge: centered below product name */
+.catalog-card-save {
+    display: flex;
+    justify-content: center;
+    padding: 7px 10px 14px;
+}
+
+.catalog-card-save .promotion-save {
+    font-size: 10px;
+    padding: 5px 9px;
+}
+
+/* Reduce gap between product name and SAVE badge */
+.catalog-card-save {
+    padding-top: 2px;
+}
+
+/* Tighter spacing between product name and SAVE badge */
+.catalog-card-name {
+    margin-bottom: 0 !important;
+}
+
+.catalog-card-save {
+    padding-top: 0 !important;
+}
+
+/* Final compact spacing for homepage product name and SAVE badge */
+.catalog-card-name {
+    min-height: 48px !important;
+    padding: 4px 14px !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+.catalog-card-save {
+    justify-content: center !important;
+    padding: 0 10px 10px !important;
+}
+
+.catalog-card-save .promotion-save {
+    font-size: 9px !important;
+    padding: 4px 8px !important;
+}
+
+@media(max-width:600px) {
+    .catalog-card-name {
+        min-height: 44px !important;
+    }
+}
+
+/* Red strikethrough for original price on discounted product details */
+.details-price.promotion-price .promotion-old-price {
+    color: #D32F2F !important;
+    text-decoration: line-through !important;
+}
+
+/* Original price stays black; only the cross-out line is red */
+.details-price.promotion-price .promotion-old-price {
+    color: #2b1b14 !important;
+    text-decoration: line-through !important;
+    text-decoration-color: #D32F2F !important;
+}
+
+/* Black text on Order Now buttons */
+.order-btn,
+.details-order-btn {
+    color: #000000 !important;
+}
+
+/* Black text on homepage SAVE badges */
+.catalog-card-save .promotion-save {
+    color: #000000 !important;
+}
+
+
+/* Footer social links, address and Google Map */
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 28px auto 34px;
+}
+
+.footer-socials a {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    color: #d9b38c;
+    font-size: 12px;
+}
+
+.footer-socials a:hover {
+    opacity: 0.75;
+}
+
+.footer-socials svg {
+    width: 25px;
+    height: 25px;
+}
+
+.footer-address {
+    margin: 30px auto 18px;
+    max-width: 600px;
+}
+
+.footer-address h4 {
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.footer-address p {
+    line-height: 1.7;
+}
+
+.footer-map {
+    max-width: 650px;
+    margin: 22px auto 30px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.footer-map iframe {
+    display: block;
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+.footer-copyright {
+    margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+    .footer-socials {
+        gap: 19px;
+    }
+    .footer-map iframe {
+        height: 250px;
+    }
+}
+
+
+/* Footer map and social links */
+.footer-address {
+    margin: 25px auto 16px;
+    max-width: 600px;
+}
+.footer-address h4 {
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+.footer-address p {
+    line-height: 1.7;
+}
+.footer-map {
+    max-width: 650px;
+    margin: 20px auto 30px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+.footer-map iframe {
+    display: block;
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 25px auto 30px;
+}
+.footer-socials a {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    color: #d9b38c;
+    font-size: 12px;
+}
+.footer-socials a:hover {
+    opacity: 0.75;
+}
+.footer-socials svg {
+    width: 25px;
+    height: 25px;
+}
+.footer-copyright {
+    margin-top: 25px;
+}
+@media (max-width: 600px) {
+    .footer-socials {
+        gap: 19px;
+    }
+    .footer-map iframe {
+        height: 250px;
+    }
+}
+
+/* Keep original price text black with only the strike-through line red */
+.details-price.promotion-price .promotion-old-price {
+    color: #2b1b14 !important;
+    text-decoration: line-through !important;
+    text-decoration-color: #D32F2F !important;
+}
+
+/* Compact footer layout */
+.footer {
+    padding: 24px 8% 16px !important;
+}
+
+.footer-map {
+    max-width: 900px !important;
+    margin: 0 auto 14px !important;
+}
+
+.footer-map iframe {
+    height: 170px !important;
+}
+
+.footer-socials {
+    margin: 10px 0 14px !important;
+}
+
+.footer h3 {
+    margin: 8px 0 !important;
+}
+
+.footer p {
+    margin: 5px 0 !important;
+}
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 18px 6% 14px !important;
+    }
+
+    .footer-map iframe {
+        height: 140px !important;
+    }
+}

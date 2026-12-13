@@ -252,7 +252,64 @@ const products = [
 
         ]
     }
-];
+ ];
+
+const bestSellerIds = new Set([
+    "04-combo-mini-pack",
+    "cute-mini-pack",
+    "12-mini-pack",
+    "cherry-strawberry-package",
+    "big-six-mix-package",
+    "big-pcs-normal-package",
+    "finger-brownies",
+    "09-pcs-large-pack",
+    "gift-packages",
+    "budget-treats"
+]);
+
+const productDiscounts = {
+    "cute-mini-pack": { original: 3800, sale: 3500 },
+    "big-six-mix-package": { original: 7000, sale: 6500 },
+    "fix-large-package": { original: 5800, sale: 5500 },
+    "fix-small-package": { original: 4800, sale: 4200 },
+    "12-pcs-marshmallow-package": { original: 7200, sale: 6800 }
+};
+
+function isPromotionActive() {
+    const now = new Date();
+    const today = [
+        now.getFullYear(),
+        String(now.getMonth() + 1).padStart(2, "0"),
+        String(now.getDate()).padStart(2, "0")
+    ].join("-");
+
+    return today >= "2026-12-18" && today <= "2027-01-10";
+}
+
+function getActiveDiscount(product) {
+    return isPromotionActive() ? productDiscounts[product.id] : null;
+}
+
+function formatPromotionPrice(amount) {
+    return "Rs. " + amount.toLocaleString("en-US");
+}
+
+function renderProductPrice(product, className = "catalog-card-price") {
+    const discount = getActiveDiscount(product);
+
+    if (!discount) {
+        return `<div class="${className}">${escapeHtml(product.price)}</div>`;
+    }
+
+    const from = product.id === "fix-large-package" ? "From " : "";
+
+    return `
+        <div class="${className} promotion-price">
+            <span class="promotion-old-price">${from}${formatPromotionPrice(discount.original)}</span>
+            <span class="promotion-new-price">${from}${formatPromotionPrice(discount.sale)}</span>
+            <span class="promotion-save">SAVE ${formatPromotionPrice(discount.original - discount.sale)}</span>
+        </div>`;
+}
 
 function getProductById(id) {
     return products.find(product => product.id === id);
@@ -274,10 +331,36 @@ function createCatalogCard(product) {
     name.className = "catalog-card-name";
     name.textContent = product.name;
 
-    card.append(image, name);
+    const badges = document.createElement("div");
+    badges.className = "catalog-card-badges";
+
+    if (bestSellerIds.has(product.id)) {
+        const bestSeller = document.createElement("span");
+        bestSeller.className = "best-seller-badge";
+        bestSeller.textContent = "BEST SELLER";
+        badges.appendChild(bestSeller);
+    }
+
+    const discount = getActiveDiscount(product);
+
+    card.append(image);
+    if (badges.childElementCount) card.append(badges);
+    card.append(name);
+
+    if (discount) {
+        const saveRow = document.createElement("div");
+        saveRow.className = "catalog-card-save";
+
+        const save = document.createElement("span");
+        save.className = "promotion-save";
+        save.textContent = `SAVE ${formatPromotionPrice(discount.original - discount.sale)}`;
+
+        saveRow.appendChild(save);
+        card.appendChild(saveRow);
+    }
+
     return card;
 }
-
 function renderProductGrid() {
     const grid = document.getElementById("productGrid");
     if (!grid) return;
@@ -300,7 +383,7 @@ function updateProductSeoMetadata(product) {
     const description = product.seoDescription || `${product.name} | ${product.description}`;
     const canonicalUrl = new URL(
         `product.html?id=${encodeURIComponent(product.id)}`,
-        "https://asaranga-94.github.io/olee-brownies-website/"
+        "https://oleebrownies.lk/"
     ).href;
     const imageUrl = new URL(product.images[0], window.location.href).href;
 
@@ -404,7 +487,7 @@ function renderProductDetails() {
             <div class="details-info">
                 <div class="details-label">BROWNIE PACKAGE</div>
                 <h1>${escapeHtml(product.name)}</h1>
-                <div class="details-price">${escapeHtml(product.price)}</div>
+                ${renderProductPrice(product, "details-price") || `<div class="details-price">${escapeHtml(product.price)}</div>`}
                 <div class="details-divider"></div>
                 <h2>PACKAGE DETAILS</h2>
                 <p>${escapeHtml(product.description)}</p>
