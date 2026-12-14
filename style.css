@@ -1194,3 +1194,35 @@ body{
         height: 26px;
     }
 }
+
+
+/* Local preview: balanced Hero-to-Our Story spacing */
+#story {
+    padding-top: 35px !important;
+    padding-bottom: 35px !important;
+}
+
+#products {
+    padding-top: 35px !important;
+}
+
+@media (max-width: 768px) {
+    #story {
+        padding-top: 25px !important;
+        padding-bottom: 25px !important;
+    }
+
+    #products {
+        padding-top: 25px !important;
+    }
+}
+
+#products {
+    padding-top: 15px !important;
+}
+
+@media (max-width: 768px) {
+    #products {
+        padding-top: 10px !important;
+    }
+}
