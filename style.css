@@ -1125,3 +1125,72 @@ body{
 .footer-socials a:hover {
     opacity: 0.75;
 }
+
+
+/* Floating WhatsApp Chat Button */
+.floating-whatsapp {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.floating-whatsapp-label {
+    background: #ffffff;
+    color: #2b1b14;
+    padding: 11px 16px;
+    border-radius: 24px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.16);
+}
+
+.floating-whatsapp-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #25D366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.floating-whatsapp-icon img {
+    width: 29px;
+    height: 29px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.floating-whatsapp:hover .floating-whatsapp-icon {
+    transform: scale(1.07);
+}
+
+@media (max-width: 600px) {
+    .floating-whatsapp {
+        right: 14px;
+        bottom: 16px;
+        gap: 8px;
+    }
+
+    .floating-whatsapp-label {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .floating-whatsapp-icon {
+        width: 49px;
+        height: 49px;
+    }
+
+    .floating-whatsapp-icon img {
+        width: 26px;
+        height: 26px;
+    }
+}

@@ -12,7 +12,6 @@ const products = [
             "images/04 COMBO mini pack 02.jpg",
             "images/04 COMBO mini pack 03.jpg",
             "images/4 COMBO mini pack 04.jpg",
-            "images/4 COMBO mini pack 05.jpg",
             "images/4 COMBO mini pack 06.jpg",
 
         ]
@@ -111,7 +110,9 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20Fix%20Small%20Pack.",
         "images": [
             "images/Fix small - 01.jpg",
-            "images/Fix small - 02.jpg"
+            "images/Fix small - 02.jpg",
+            "images/Fix small - 05.jpeg",
+            "images/Fix small - 06.jpeg"
         ]
     },
     {
@@ -167,7 +168,8 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi!%20I'd%20like%20to%20order%20the%2012%20pcs%20LARGE%20MARSHMALLOWS%20BROWNIE%20PACKAGE.",
         "images": [
             "images/Marshmallows 01.jpg",
-            "images/Marshmallows 02.jpg"
+            "images/Marshmallows 02.jpg",
+            "images/Marshmallow brownie 03.jpeg",
         ]
     },
     {
@@ -206,7 +208,10 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Olee%20Brownies,%20I'd%20like%20to%20know%20more%20about%20your%20Wedding%20Packages.",
         "images": [
             "images/Wedding 01.jpg",
-            "images/Wedding 02.jpg"
+            "images/Wedding 03.jpeg",
+            "images/Wedding 04.jpeg",
+            "images/Wedding 05.jpeg",
+            "images/Wedding 06.jpeg"
         ]
     },
     {
@@ -218,8 +223,7 @@ const products = [
         "price": "Customisable Pricing",
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Olee%20Brownies,%20I'd%20like%20to%20know%20more%20about%20your%20Birthday%20Packages.",
         "images": [
-            "images/Birthday 01.jpg",
-            "images/Birthday 02.jpg"
+            "images/Birthday 01.jpg"
         ]
     },
     {
@@ -234,7 +238,7 @@ const products = [
             "images/Party Events 01.jpg",
             "images/Party Events 02.jpg",
             "images/Party Events 03.jpg",
-            "images/Party Events 04.jpg"
+            "images/Party Events 04.jpg",
         ]
     },
     {
