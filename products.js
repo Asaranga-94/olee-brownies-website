@@ -9,7 +9,12 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%2004%20COMBO%20MINI%20PACK.",
         "images": [
             "images/04 COMBO mini pack 01.jpg",
-            "images/04 COMBO mini pack 02.jpg"
+            "images/04 COMBO mini pack 02.jpg",
+            "images/04 COMBO mini pack 03.jpg",
+            "images/4 COMBO mini pack 04.jpg",
+            "images/4 COMBO mini pack 05.jpg",
+            "images/4 COMBO mini pack 06.jpg",
+
         ]
     },
     {
@@ -22,7 +27,13 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20cute%20mini%20package.",
         "images": [
             "images/Cute mini pack 01.jpg",
-            "images/Cute mini pack 02.jpg"
+            "images/Cute mini pack 02.jpg",
+            "images/Cute mini pack 03.jpg",
+            "images/Cute mini pack 04.jpg",
+            "images/Cute mini pack 05.jpg",
+            "images/Cute mini pack 06.jpg",
+            "images/Cute mini pack 07.jpg",
+            "images/Cute mini pack 08.jpg"
         ]
     },
     {
@@ -112,8 +123,12 @@ const products = [
         "price": "Rs. 6000",
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20FINGER%20BROWNIE%20pack.",
         "images": [
-            "images/Finger pack -01.jpg",
-            "images/Finger pack -02.jpg"
+                "images/Finger pack -01.jpg",
+                "images/Finger pack -02.jpg",
+                "images/Finger pack -03.jpg",
+                "images/Finger 4.jpg",
+                "images/Finger pack -06.jpg",
+                "images/Finger 6.jpg"
         ]
     },
     {
