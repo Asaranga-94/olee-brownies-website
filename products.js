@@ -2,7 +2,7 @@ const products = [
     {
         "id": "04-combo-mini-pack",
         "name": "04 Combo Mini Pack",
-        "description": "\"Budget Pack - taste 3 delicious flavors!\n        Topped with chocolate chips & fruits.\n        Great value for this yummy brownie!\"",
+        "description": "\"Budget Pack - taste 3 delicious flavors! Topped with chocolate chips & fruits. Great value for this yummy brownie!\"",
         "seoTitle": "04 Combo Mini Pack | Brownies Sri Lanka | Olee ' Brownies",
         "seoDescription": "Order the 04 Combo Mini Pack from Olee ' Brownies in Sri Lanka. Three brownie flavours topped with chocolate chips and fruits. Pre-orders available.",
         "price": "Rs. 3000",
@@ -10,10 +10,9 @@ const products = [
         "images": [
             "images/04 COMBO mini pack 01.jpg",
             "images/04 COMBO mini pack 02.jpg",
-            "images/04 COMBO mini pack 03.jpg",
+            "images/04 COMBO mini pack 03.jpeg",
             "images/4 COMBO mini pack 04.jpg",
-            "images/4 COMBO mini pack 06.jpg",
-
+            "images/4 COMBO mini pack 06.jpg"
         ]
     },
     {
@@ -58,7 +57,10 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20Cherry%20or%20strawberry%20package.",
         "images": [
             "images/Six cherry -01.jpg",
-            "images/Six cherry -02.jpg"
+            "images/Six cherry -02.jpg",
+            "images/Six cherry -03.jpg",
+            "images/Six cherry -04.jpg",
+            "images/Six cherry -05.jpg"
         ]
     },
     {
@@ -71,7 +73,9 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20BIG%20six%20mix%20package.",
         "images": [
             "images/Six MIX 01.jpg",
-            "images/Six MIX 02.jpg"
+            "images/Six MIX 02.jpg",
+            "images/Six MIX 03.jpeg",
+            "images/Six MIX 04.jpeg"
         ]
     },
     {
@@ -84,7 +88,9 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20BIG%20PCS%20normal%20PACKAGE.",
         "images": [
             "images/Six normal 01.jpg",
-            "images/Six normal 02.jpg"
+            "images/Six normal 02.jpg",
+            "images/Six normal 03.jpeg",
+            "images/Six normal 04.jpeg"
         ]
     },
     {
@@ -124,12 +130,12 @@ const products = [
         "price": "Rs. 6000",
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20FINGER%20BROWNIE%20pack.",
         "images": [
-                "images/Finger pack -01.jpg",
-                "images/Finger pack -02.jpg",
-                "images/Finger pack -03.jpg",
-                "images/Finger 4.jpg",
-                "images/Finger pack -06.jpg",
-                "images/Finger 6.jpg"
+            "images/Finger pack -02.jpg",
+            "images/Finger pack -06.jpg",
+            "images/Finger pack -01.jpg",
+            "images/Finger 6.jpg",
+            "images/Finger pack -03.jpg",
+            "images/Finger 4.jpg"
         ]
     },
     {
@@ -142,7 +148,9 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%2009%20pcs%20LARGE%20PACK.",
         "images": [
             "images/09 large 01.jpg",
-            "images/09 large 02.jpg"
+            "images/09 large 02.jpg",
+            "images/09 large 03.jpg",
+            "images/09 large 04.jpg"
         ]
     },
     {
@@ -182,7 +190,10 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20Brownie%20Mini%20Cake%20(Layered/Sliced).",
         "images": [
             "images/Brownie Mini Cake 01.jpg",
-            "images/Brownie Mini Cake 02.jpg"
+            "images/Brownie Mini Cake 02.jpg",
+            "images/Brownie Mini Cake 03.jpg",
+            "images/Brownie Mini Cake 04.jpg",
+            "images/Brownie Mini Cake 05.jpg"
         ]
     },
     {
@@ -195,7 +206,9 @@ const products = [
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Browniee,%20I'd%20like%20to%20order%20the%20BROWNIE%20CAKES%20(LARGE%20%26%20SMALL%20SIZES).",
         "images": [
             "images/Brownies cakes 01.jpg",
-            "images/Brownies cakes 02.jpg"
+            "images/Brownies cakes 02.jpg",
+            "images/Brownies cakes 03.jpg",
+            "images/Brownies cakes 04.jpg"
         ]
     },
     {
@@ -223,7 +236,9 @@ const products = [
         "price": "Customisable Pricing",
         "whatsapp": "https://wa.me/94740463349?text=Hi%20Olee%20Brownies,%20I'd%20like%20to%20know%20more%20about%20your%20Birthday%20Packages.",
         "images": [
-            "images/Birthday 01.jpg"
+            "images/Birthday 01.jpg",
+            "images/Birthday 02.jpg",
+            "images/Birthday 03.jpg"
         ]
     },
     {
