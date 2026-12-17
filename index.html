@@ -88,11 +88,101 @@
 
 
 <!-- Reviews -->
+<!-- Reviews -->
 <section class="section" id="reviews">
 <!-- Elfsight Google Reviews | Untitled Google Reviews -->
-<script async="" src="https://elfsightcdn.com/platform.js"></script>
-<div class="elfsight-app-b233a08d-9546-4396-a760-d1d3bc29a9dc" data-elfsight-app-lazy=""></div>
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-f33fd925-8630-4216-a2ba-df45c42a2b0c" data-elfsight-app-lazy></div>
 </section>
+
+<script>
+(async function () {
+    const endpoint = "https://featurable.com/api/v1/widgets/78af50c3-525c-4c0a-b2bd-de44214a185a";
+    const track = document.getElementById("reviewsTrack");
+    const count = document.getElementById("reviewsCount");
+
+    try {
+        const response = await fetch(endpoint);
+        if (!response.ok) throw new Error("Reviews could not be loaded.");
+
+        const data = await response.json();
+        if (!data.success || !Array.isArray(data.reviews)) {
+            throw new Error("Invalid review data.");
+        }
+
+        track.replaceChildren();
+        count.textContent = data.totalReviewCount + " Google Reviews";
+
+        data.reviews.forEach(review => {
+            const reviewer = review.reviewer || {};
+            const card = document.createElement("article");
+            card.className = "custom-review-card";
+
+            const top = document.createElement("div");
+            top.className = "custom-review-top";
+
+            if (reviewer.profilePhotoUrl) {
+                const avatar = document.createElement("img");
+                avatar.className = "custom-review-avatar";
+                avatar.src = reviewer.profilePhotoUrl;
+                avatar.alt = "";
+                avatar.loading = "lazy";
+                avatar.referrerPolicy = "no-referrer";
+                avatar.onerror = () => avatar.remove();
+                top.appendChild(avatar);
+            }
+
+            const identity = document.createElement("div");
+            identity.className = "custom-review-identity";
+
+            const name = document.createElement("strong");
+            name.textContent = reviewer.displayName || "Google reviewer";
+
+            const source = document.createElement("span");
+            source.textContent = "Google";
+
+            identity.append(name, source);
+            top.appendChild(identity);
+            card.appendChild(top);
+
+            const stars = document.createElement("div");
+            stars.className = "custom-review-stars";
+            stars.textContent = "★".repeat(Math.max(0, Math.min(5, Number(review.starRating) || 0)));
+            card.appendChild(stars);
+
+            const comment = document.createElement("p");
+            comment.className = "custom-review-comment";
+            comment.textContent = review.comment || "";
+            card.appendChild(comment);
+
+            const date = document.createElement("span");
+            date.className = "custom-review-date";
+            if (review.createTime) {
+                date.textContent = new Date(review.createTime).toLocaleDateString(
+                    undefined, { year: "numeric", month: "short", day: "numeric" }
+                );
+            }
+            card.appendChild(date);
+
+            track.appendChild(card);
+        });
+
+        if (!data.reviews.length) {
+            track.textContent = "No reviews are available right now.";
+        }
+    } catch (error) {
+        track.textContent = "Customer reviews are temporarily unavailable. Please visit us on Google.";
+        console.error("Olee reviews:", error);
+    }
+
+    document.getElementById("reviewsPrev").addEventListener("click", () => {
+        track.scrollBy({ left: -track.clientWidth, behavior: "smooth" });
+    });
+    document.getElementById("reviewsNext").addEventListener("click", () => {
+        track.scrollBy({ left: track.clientWidth, behavior: "smooth" });
+    });
+})();
+</script>
 <!-- Contact -->
 <footer class="footer" id="contact">
 
